@@ -1,0 +1,10 @@
+Incident ID: IR-2026-004
+
+Summary:
+Suspicious outbound traffic was detected from workstation WS-14.
+
+Actions Taken:
+- Isolated workstation
+- Collected volatile memory
+- Reset associated credentials
+- Began forensic investigation

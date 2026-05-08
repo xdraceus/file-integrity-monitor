@@ -1,0 +1,4 @@
+May 07 08:14:22 server sshd[1024]: Accepted password for admin from 192.168.1.15
+May 07 08:15:11 server sshd[1025]: Failed password for root from 203.0.113.5
+May 07 08:15:45 server sudo: user1 executed /usr/bin/systemctl restart apache2
+May 07 08:16:12 server sshd[1026]: Accepted publickey for analyst from 192.168.1.20

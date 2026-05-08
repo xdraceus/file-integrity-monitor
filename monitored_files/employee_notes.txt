@@ -1,0 +1,4 @@
+Reminder:
+- Rotate administrator passwords every 90 days.
+- Review endpoint detection alerts weekly.
+- Verify backup restoration procedures monthly.
